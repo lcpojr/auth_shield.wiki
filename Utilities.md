@@ -1,4 +1,4 @@
-# Utilities
+# Helpfull validations
 
 If you are using phoenix `AuthShield` you can use our plug and validations in order to
 provide authentication to your endpoints.
