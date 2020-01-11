@@ -1,5 +1,3 @@
-# Database
-
 Our implementation uses an resource management and role based authorization.
 
 ## UML Model
