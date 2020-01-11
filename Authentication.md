@@ -1,5 +1,3 @@
-# Authentication architecture
-
 AuthShield implements a Session authentication Standard Flow.
 In this aprouch every time the user logs in we generate an session and returns it on a cookie.
 
